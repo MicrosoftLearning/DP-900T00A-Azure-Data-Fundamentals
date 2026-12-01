@@ -44,11 +44,11 @@ If Microsoft Power BI Desktop is not already installed on your Windows computer,
 
 1. In the **From web** dialog box, enter the following URL and then select **OK**:
 
-    ```
-    https://github.com/MicrosoftLearning/DP-900T00A-Azure-Data-Fundamentals/raw/master/power-bi/customers.csv
-    ```
+```
+https://github.com/MicrosoftLearning/DP-900T00A-Azure-Data-Fundamentals/raw/master/power-bi/customers.csv
+```
 
-    > _**Tip**: Using the Web connector with sample CSV files means everyone works from the same clean data — no local files or credentials needed._
+> _**Tip**: Using the Web connector with sample CSV files means everyone works from the same clean data — no local files or credentials needed._
 
 1. In the Access Web content dialog, select **Connect**.
 
@@ -64,19 +64,19 @@ If Microsoft Power BI Desktop is not already installed on your Windows computer,
 
 1. In the **From web** dialog box, enter the following URL and then select **OK**:
 
-    ```
-    https://github.com/MicrosoftLearning/DP-900T00A-Azure-Data-Fundamentals/raw/master/power-bi/products.csv
-    ```
+```
+https://github.com/MicrosoftLearning/DP-900T00A-Azure-Data-Fundamentals/raw/master/power-bi/products.csv
+```
 
 1. In the dialog, select **Load** to load the product data in this file into the data model.
 
 1. Repeat the previous three steps to import a third dataset containing order data from the following URL:
 
-    ```
-    https://github.com/MicrosoftLearning/DP-900T00A-Azure-Data-Fundamentals/raw/master/power-bi/orders.csv
-    ```
+```
+https://github.com/MicrosoftLearning/DP-900T00A-Azure-Data-Fundamentals/raw/master/power-bi/orders.csv
+```
 
-    > _**Tip**: Bringing in Customers, Products, and Orders creates a small, realistic model. Multiple related tables let you analyze across entities (for example, revenue by product category and city)._
+> _**Tip**: Bringing in Customers, Products, and Orders creates a small, realistic model. Multiple related tables let you analyze across entities (for example, revenue by product category and city)._
 
 ## Explore a data model
 
